@@ -114,7 +114,7 @@
     var sc = screens[i];
     bar.style.width = (state.sent ? 100 : Math.round((i / LAST) * 100)) + "%";
     if (state.sent) return renderDone();
-    if (sc.kind === "intro") { topMeta.textContent = S.client; renderIntro(); }
+    if (sc.kind === "intro") { topMeta.textContent = S.client + " · Strategy kick-off"; renderIntro(); }
     else { topMeta.textContent = "Part " + sc.part.key + " · " + i + " of " + LAST; renderQuestions(sc, i); }
     window.scrollTo(0, 0);
     if (focusFirst) { var f = stage.querySelector("textarea, input"); if (f) f.focus({ preventScroll: true }); }
