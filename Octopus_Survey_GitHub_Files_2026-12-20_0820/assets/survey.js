@@ -255,8 +255,8 @@
       el("p", { class: "eyebrow", text: "Sent" }),
       el("h1", { text: "Thank you, your answers are in." }),
       el("ul", { class: "intro__list" }, [
-        el("li", {}, [el("span", { text: "24 January" }), el("p", { text: "You will get a short pre-read. Please read it before we meet." })]),
-        el("li", {}, [el("span", { text: "30 January" }), el("p", { text: "Bring one member story you tell often." })])
+        el("li", {}, [el("span", { text: "Before we meet" }), el("p", { text: "You will get a short pre-read. Please read it before we meet." })]),
+        el("li", {}, [el("span", { text: "On the day" }), el("p", { text: "Bring one member story you tell often." })])
       ]),
       el("p", { class: "hint", style: "margin-top:28px" }, [
         "Need to change something? ",
