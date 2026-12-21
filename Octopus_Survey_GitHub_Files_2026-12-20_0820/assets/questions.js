@@ -6,7 +6,7 @@ window.SURVEY = {
   id: "octopus-prework-2027",
   client: "Octopus",
   title: "Pre-work survey",
-  event: "Strategy kick-off, 30–31 January 2027",
+  event: "Strategy kick-off",
   due: "Thursday 14 January",
   minutes: 25,
   parts: [
